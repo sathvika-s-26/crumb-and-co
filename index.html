@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crumb & Co. — Little joys, freshly baked. Discover handcrafted cakes, pastries, cookies and breads.">
+  <title>Crumb & Co. | Little Joys, Freshly Baked</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Announcement -->
+  <div class="announcement">
+    <p>Freshly baked happiness, every day! <span>♡</span></p>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <a href="index.html" class="brand" aria-label="Crumb and Co. home">
+        <span class="brand-art" aria-hidden="true">🧁🍓</span>
+        <span class="brand-name">Crumb <span>&</span> Co.</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="wishlist.html" class="header-icon" aria-label="Wishlist">
+          ♡ <span class="count-badge" id="wishlistCount">0</span>
+        </a>
+        <a href="cart.html" class="header-icon" aria-label="Shopping bag">
+          ♧ <span class="count-badge" id="cartCount">0</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <span class="eyebrow">HANDCRAFTED WITH LOVE</span>
+        <h1>A little sweetness goes a <span>long way.</span></h1>
+        <p>
+          From dreamy cakes to little everyday treats, find something
+          deliciously special at your favourite neighbourhood bakery.
+        </p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn btn-primary">Explore Menu <span>→</span></a>
+          <a href="custom-cake.html" class="btn btn-secondary">Customise a Cake</a>
+        </div>
+        <div class="hero-note">
+          <span>♡</span> Made fresh. Made with love. Made for you.
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-blob"></div>
+        <div class="hero-cake" aria-label="Illustration placeholder for a celebration cake">
+          <span class="cake-sparkle sparkle-one">✦</span>
+          <span class="cake-sparkle sparkle-two">✧</span>
+          <span class="cake-fruit">🍓</span>
+          <div class="cake-top"></div>
+          <div class="cake-body">
+            <div class="cake-icing"></div>
+            <div class="cake-decoration">♡　✿　♡</div>
+          </div>
+          <div class="cake-plate"></div>
+        </div>
+        <div class="floating-note note-top">Baked fresh daily ♡</div>
+        <div class="floating-note note-bottom">A little treat?</div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories-section section-shell">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span>
+          <h2>What are you craving?</h2>
+        </div>
+        <a href="shop.html" class="text-link">View everything →</a>
+      </div>
+
+      <div class="category-grid">
+        <a class="category-card category-cakes" href="shop.html?category=cakes">
+          <span class="category-art">🎂</span>
+          <span class="category-title">Cakes</span>
+          <span class="category-subtitle">Made for sweet moments</span>
+          <span class="category-arrow">↗</span>
+        </a>
+
+        <a class="category-card category-pastries" href="shop.html?category=pastries">
+          <span class="category-art">🥐</span>
+          <span class="category-title">Pastries</span>
+          <span class="category-subtitle">Flaky little delights</span>
+          <span class="category-arrow">↗</span>
+        </a>
+
+        <a class="category-card category-cookies" href="shop.html?category=cookies">
+          <span class="category-art">🍪</span>
+          <span class="category-title">Cookies</span>
+          <span class="category-subtitle">A bite of happiness</span>
+          <span class="category-arrow">↗</span>
+        </a>
+
+        <a class="category-card category-breads" href="shop.html?category=breads">
+          <span class="category-art">🍞</span>
+          <span class="category-title">Breads</span>
+          <span class="category-subtitle">Fresh from our oven</span>
+          <span class="category-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="bestsellers-section">
+      <div class="section-shell">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">THE CROWD FAVOURITES</span>
+            <h2>Our little bestsellers</h2>
+            <p class="section-description">The treats everyone keeps coming back for.</p>
+          </div>
+          <a href="shop.html" class="text-link">Shop all treats →</a>
+        </div>
+
+        <div class="product-grid" id="bestsellerGrid">
+          <!-- Product cards are rendered by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotion -->
+    <section class="promo-section section-shell">
+      <div class="promo-card">
+        <div class="promo-copy">
+          <span class="eyebrow">A LITTLE EXTRA LOVE</span>
+          <h2>Make ordinary days feel like celebrations.</h2>
+          <p>Discover our collection of treats made for sharing, gifting and making memories.</p>
+          <a href="shop.html" class="btn btn-light">Explore the collection →</a>
+        </div>
+        <div class="promo-art" aria-hidden="true">
+          <span>🍰</span>
+          <span>🍓</span>
+          <span>♡</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom cake CTA -->
+    <section class="custom-section section-shell">
+      <div class="custom-art" aria-hidden="true">🎂</div>
+      <div class="custom-copy">
+        <span class="eyebrow">YOUR CAKE, YOUR WAY</span>
+        <h2>Dream it. We'll bake it.</h2>
+        <p>Choose your flavours, frosting and little finishing touches to create a cake that's wonderfully yours.</p>
+        <a href="custom-cake.html" class="btn btn-primary">Create your cake <span>→</span></a>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="story-section">
+      <div class="section-shell story-inner">
+        <div class="story-art" aria-hidden="true">
+          <div class="story-circle">♡</div>
+          <span class="story-cupcake">🧁</span>
+          <span class="story-strawberry">🍓</span>
+        </div>
+        <div class="story-copy">
+          <span class="eyebrow">A BAKERY WITH A LITTLE HEART</span>
+          <h2>Small batches. Big feelings.</h2>
+          <p>
+            We believe the best memories often begin with something sweet.
+            That's why every Crumb & Co. treat is imagined with care,
+            baked with love and made to bring a little joy to your day.
+          </p>
+          <a href="about.html" class="text-link">A little more about us →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section section-shell">
+      <div class="newsletter-card">
+        <span class="newsletter-icon">✉</span>
+        <span class="eyebrow">A SWEET NOTE FROM US</span>
+        <h2>Good things are baking.</h2>
+        <p>Get little updates, seasonal treats and a sprinkle of bakery happiness.</p>
+
+        <form class="newsletter-form" id="newsletterForm">
+          <label class="sr-only" for="newsletterEmail">Your email address</label>
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="Your email address"
+            required
+          >
+          <button type="submit" class="btn btn-primary">Count me in →</button>
+        </form>
+        <p class="form-message" id="newsletterMessage" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="section-shell footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-art">🧁🍓</span>
+          <span class="brand-name">Crumb <span>&</span> Co.</span>
+        </a>
+        <p>Little joys, freshly baked. Made with love and a generous sprinkle of happiness.</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">Our Story</a>
+        <a href="custom-cake.html">Custom Cakes</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Help</h3>
+        <a href="contact.html">Contact us</a>
+        <a href="cart.html">Your bag</a>
+        <a href="wishlist.html">Wishlist</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Find us</h3>
+        <p>Monday – Saturday</p>
+        <p>9:00 AM – 7:00 PM</p>
+        <a href="mailto:hello@crumbandco.example">hello@crumbandco.example</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom section-shell">
+      <p>© <span id="currentYear"></span> Crumb & Co. Made with ♡ and a little sugar.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Toast notifications -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
