@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact Us | Crumb & Co.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🥐</span>
+        <span>Crumb <span class="logo-amp">&</span> Co.</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="custom-cake.html">Custom Cakes</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="wishlist.html" class="header-icon" aria-label="Wishlist">
+          ♡ <span class="wishlist-count">0</span>
+        </a>
+
+        <a href="cart.html" class="header-icon" aria-label="Shopping bag">
+          🛍 <span class="cart-count">0</span>
+        </a>
+
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          ☰
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- HERO -->
+    <section class="contact-hero">
+      <div class="container contact-hero-inner">
+
+        <span class="eyebrow">WE'D LOVE TO HEAR FROM YOU ♡</span>
+
+        <h1>
+          Let's have a
+          <span>little chat.</span>
+        </h1>
+
+        <p>
+          Questions, cake ideas, or just want to say hello?
+          Our little inbox is always open.
+        </p>
+
+        <span class="contact-hero-decoration">💌</span>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT CONTENT -->
+    <section class="contact-main section-padding">
+      <div class="container contact-layout">
+
+        <!-- CONTACT INFORMATION -->
+        <div class="contact-info">
+
+          <span class="eyebrow">SAY HELLO</span>
+
+          <h2>We're all ears!</h2>
+
+          <p>
+            Whether you're planning a celebration or
+            looking for your next favourite treat,
+            we'd love to hear from you.
+          </p>
+
+          <div class="contact-info-list">
+
+            <article class="contact-info-item">
+              <span class="contact-info-icon">✉️</span>
+              <div>
+                <h3>Email</h3>
+                <p>hello@crumbandco.example</p>
+              </div>
+            </article>
+
+            <article class="contact-info-item">
+              <span class="contact-info-icon">🕒</span>
+              <div>
+                <h3>Our hours</h3>
+                <p>Monday – Saturday</p>
+                <p>9:00 AM – 6:00 PM</p>
+              </div>
+            </article>
+
+            <article class="contact-info-item">
+              <span class="contact-info-icon">🎂</span>
+              <div>
+                <h3>Custom cake enquiries</h3>
+                <p>Have a special design in mind?</p>
+                <a href="custom-cake.html">Create your cake →</a>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="contact-note">
+            <span>♡</span>
+            <p>
+              A little note: Crumb & Co. is a
+              fictional bakery created as a demo project.
+            </p>
+          </div>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form-card">
+
+          <span class="eyebrow">DROP US A NOTE</span>
+
+          <h2>Send a message</h2>
+
+          <p>We'll pretend to put the kettle on while we read it!</p>
+
+          <form id="contactForm" novalidate>
+
+            <div class="form-group">
+              <label for="contactName">Your name</label>
+              <input
+                type="text"
+                id="contactName"
+                name="name"
+                placeholder="What should we call you?"
+                required
+                minlength="2"
+              >
+              <small class="field-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Email address</label>
+              <input
+                type="email"
+                id="contactEmail"
+                name="email"
+                placeholder="you@example.com"
+                required
+              >
+              <small class="field-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <select id="contactSubject" name="subject" required>
+                <option value="">Choose a topic</option>
+                <option value="Order enquiry">Order enquiry</option>
+                <option value="Custom cake">Custom cake</option>
+                <option value="Product question">Product question</option>
+                <option value="Feedback">Feedback</option>
+                <option value="Something else">Something else</option>
+              </select>
+              <small class="field-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Your message</label>
+              <textarea
+                id="contactMessage"
+                name="message"
+                rows="5"
+                placeholder="Tell us what's on your mind..."
+                required
+                minlength="10"
+              ></textarea>
+              <small class="field-error"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary contact-submit">
+              Send message ♡
+            </button>
+
+            <p class="contact-form-disclaimer">
+              Demo form only. Messages are not sent or stored.
+            </p>
+
+            <div
+              id="contactSuccess"
+              class="contact-success"
+              role="status"
+              hidden
+            >
+              <span>💌</span>
+              <strong>Message ready!</strong>
+              <p>
+                Thanks for stopping by. This is a demo,
+                so your message hasn't actually been sent.
+              </p>
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="contact-faq section-padding">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">A FEW LITTLE ANSWERS</span>
+          <h2>Frequently asked questions</h2>
+          <p>Some things you might be wondering about.</p>
+        </div>
+
+        <div class="faq-list">
+
+          <details class="faq-item">
+            <summary>Can I customise my own cake?</summary>
+            <p>
+              Absolutely! Visit our Custom Cake Studio to
+              choose your flavour, size, frosting,
+              decorations and personal message.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I add products to my wishlist?</summary>
+            <p>
+              Yes! Tap the heart icon on a product to
+              save it to your wishlist and revisit it later.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How is delivery calculated?</summary>
+            <p>
+              Delivery is ₹50 for orders below ₹999.
+              Orders of ₹999 or more receive free delivery
+              in this demo.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I actually place an order?</summary>
+            <p>
+              This is a frontend demonstration.
+              Checkout and order confirmation are simulated;
+              no real orders or payments are processed.
+            </p>
+          </details>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="contact-cta section-padding">
+      <div class="container">
+
+        <div class="contact-cta-card">
+          <span>🍓</span>
+
+          <h2>Enough chatting. Let's get something sweet!</h2>
+
+          <p>Your next little joy is just around the corner.</p>
+
+          <a href="shop.html" class="btn btn-primary">
+            Explore the bakery
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          🥐 Crumb <span>& Co.</span>
+        </a>
+
+        <p>Little joys, freshly baked.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="shop.html">Shop</a>
+        <a href="custom-cake.html">Custom Cakes</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <p class="footer-bottom">
+        © 2026 Crumb & Co. Made with ♡ and a little sugar.
+      </p>
+
+    </div>
+  </footer>
+
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+
+</body>
+</html>
