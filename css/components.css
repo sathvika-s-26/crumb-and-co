@@ -1195,3 +1195,614 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ========================================
+   CUSTOM CAKE STUDIO
+======================================== */
+
+.cake-studio-page {
+  padding: 50px 6% 90px;
+}
+
+.cake-studio-heading {
+  margin-bottom: 55px;
+}
+
+.cake-studio-layout {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 55px;
+  align-items: start;
+}
+
+/* PREVIEW SECTION */
+
+.cake-preview-section {
+  position: sticky;
+  top: 30px;
+}
+
+.cake-preview-heading {
+  margin-bottom: 20px;
+}
+
+.cake-preview-heading h2 {
+  font-family: "Fraunces", serif;
+  font-size: 27px;
+  color: var(--text-dark, #513A35);
+  margin-top: 8px;
+}
+
+.cake-preview-card {
+  position: relative;
+  min-height: 490px;
+  border-radius: 28px;
+  background: #FFF1F2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 35px 20px;
+}
+
+.cake-preview-decor {
+  position: absolute;
+  color: #E98299;
+  font-size: 30px;
+}
+
+.decor-one {
+  top: 45px;
+  left: 45px;
+}
+
+.decor-two {
+  top: 90px;
+  right: 55px;
+  font-size: 36px;
+}
+
+.decor-three {
+  bottom: 95px;
+  left: 65px;
+}
+
+.cake-illustration {
+  width: 290px;
+  height: 260px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  transition: transform 0.3s ease;
+}
+
+.cake-illustration:hover {
+  transform: translateY(-5px);
+}
+
+.cake-topper {
+  position: absolute;
+  top: -15px;
+  font-size: 34px;
+  color: #E98299;
+  z-index: 5;
+}
+
+.cake-layer {
+  position: relative;
+  transition: background-color 0.3s ease,
+              height 0.3s ease;
+}
+
+.cake-top-layer {
+  width: 190px;
+  height: 90px;
+  border-radius: 50% 50% 12px 12px / 35% 35% 12px 12px;
+  background: #F8DCC7;
+  z-index: 2;
+}
+
+.cake-bottom-layer {
+  width: 250px;
+  height: 95px;
+  margin-top: -7px;
+  border-radius: 12px 12px 20px 20px;
+  background: #EFC6B0;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.cake-frosting-drip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 28px;
+  border-radius: 50%;
+  background: #FFF5E9;
+}
+
+.cake-decoration {
+  position: absolute;
+  top: 5px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  font-size: 25px;
+  z-index: 3;
+}
+
+.cake-bottom-detail {
+  position: absolute;
+  top: 22px;
+  left: 12px;
+  right: 12px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.35);
+}
+
+.cake-plate {
+  width: 290px;
+  height: 18px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 4px solid #F4D6D9;
+  margin-top: -2px;
+}
+
+.cake-preview-message {
+  margin-top: 20px;
+  font-family: "Fraunces", serif;
+  font-size: 21px;
+  font-weight: 600;
+  color: #8C5260;
+  text-align: center;
+  min-height: 30px;
+}
+
+.cake-preview-caption {
+  margin-top: 12px;
+  color: #997C7C;
+  font-size: 13px;
+  text-align: center;
+}
+
+.cake-preview-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 15px;
+  background: #FFF9F1;
+  color: #846D63;
+  font-size: 14px;
+}
+
+.cake-preview-note p {
+  margin: 0;
+}
+
+
+/* CUSTOMISATION CARDS */
+
+.cake-customisation-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cake-option-card {
+  background: #FFFFFF;
+  border: 1px solid #F1E6E0;
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 20px rgba(81, 58, 53, 0.035);
+}
+
+.cake-option-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.cake-option-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.option-number {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #FCE8EC;
+  color: #C86F84;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.cake-option-heading h2 {
+  font-family: "Fraunces", serif;
+  font-size: 20px;
+  color: #513A35;
+  margin: 0;
+}
+
+.option-required,
+.option-optional {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 6px 10px;
+  border-radius: 30px;
+  white-space: nowrap;
+}
+
+.option-required {
+  background: #FFF0F1;
+  color: #C56C7C;
+}
+
+.option-optional {
+  background: #F4F0E9;
+  color: #88796B;
+}
+
+
+/* FLAVOUR OPTIONS */
+
+.cake-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.cake-choice {
+  position: relative;
+  min-height: 105px;
+  border: 1.5px solid #EFE5E0;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cake-choice input,
+.cake-size-choice input,
+.frosting-choice input,
+.decoration-choice input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cake-choice:hover,
+.cake-size-choice:hover,
+.frosting-choice:hover,
+.decoration-choice:hover {
+  border-color: #E98299;
+  transform: translateY(-2px);
+}
+
+.cake-choice.selected,
+.cake-size-choice.selected,
+.frosting-choice.selected {
+  border-color: #E98299;
+  background: #FFF3F5;
+  box-shadow: 0 0 0 2px rgba(233,130,153,0.12);
+}
+
+.choice-icon {
+  font-size: 27px;
+}
+
+.choice-name {
+  font-size: 12px;
+  font-weight: 800;
+  color: #66514A;
+}
+
+
+/* SIZE OPTIONS */
+
+.cake-size-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.cake-size-choice {
+  position: relative;
+  border: 1.5px solid #EFE5E0;
+  border-radius: 14px;
+  padding: 18px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  text-align: center;
+}
+
+.size-weight {
+  font-family: "Fraunces", serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #513A35;
+}
+
+.size-description {
+  font-size: 11px;
+  color: #917F76;
+}
+
+
+/* FROSTING OPTIONS */
+
+.cake-frosting-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.frosting-choice {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px;
+  border: 1.5px solid #EFE5E0;
+  border-radius: 13px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  color: #66514A;
+  transition: 0.2s ease;
+}
+
+.frosting-swatch {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid rgba(81,58,53,0.1);
+}
+
+.buttercream-swatch {
+  background: #FFF1D6;
+}
+
+.ganache-swatch {
+  background: #70412F;
+}
+
+.whipped-swatch {
+  background: #FFFDF8;
+}
+
+
+/* DECORATIONS */
+
+.cake-decoration-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.decoration-choice {
+  position: relative;
+  border: 1.5px solid #EFE5E0;
+  border-radius: 13px;
+  padding: 15px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  text-align: center;
+}
+
+.decoration-choice span {
+  font-size: 25px;
+}
+
+.decoration-choice strong {
+  font-size: 11px;
+  color: #66514A;
+}
+
+.decoration-choice:has(input:checked) {
+  border-color: #E98299;
+  background: #FFF3F5;
+}
+
+
+/* PERSONAL MESSAGE */
+
+.cake-message-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid #EFE5E0;
+  border-radius: 12px;
+  font-family: "Nunito", sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.cake-message-input:focus {
+  border-color: #E98299;
+}
+
+.message-character-count {
+  margin-top: 8px;
+  text-align: right;
+  color: #9B8980;
+  font-size: 12px;
+}
+
+
+/* PRICE SUMMARY */
+
+.cake-price-card {
+  background: #FFF0F2;
+  border-radius: 18px;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.cake-price-card h2 {
+  font-family: "Fraunces", serif;
+  font-size: 22px;
+  color: #513A35;
+  margin: 7px 0;
+}
+
+.cake-price-card p {
+  font-size: 13px;
+  color: #94777B;
+  margin: 0;
+}
+
+.cake-price-card > strong {
+  font-family: "Fraunces", serif;
+  font-size: 30px;
+  color: #C86F84;
+  white-space: nowrap;
+}
+
+.cake-add-button {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  font-family: "Nunito", sans-serif;
+  font-size: 15px;
+  padding: 17px;
+}
+
+.cake-form-note {
+  font-size: 12px;
+  color: #99877F;
+  text-align: center;
+  margin-top: 13px;
+  line-height: 1.6;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .cake-studio-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .cake-preview-section {
+    position: relative;
+    top: auto;
+  }
+
+  .cake-preview-card {
+    min-height: 430px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cake-studio-page {
+    padding: 35px 5% 65px;
+  }
+
+  .cake-studio-heading {
+    margin-bottom: 35px;
+  }
+
+  .cake-option-card {
+    padding: 19px 15px;
+  }
+
+  .cake-choice-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cake-size-options {
+    gap: 7px;
+  }
+
+  .size-description {
+    font-size: 10px;
+  }
+
+  .cake-decoration-options {
+    gap: 7px;
+  }
+
+  .cake-preview-card {
+    min-height: 390px;
+  }
+
+  .cake-illustration {
+    transform: scale(0.85);
+  }
+
+  .cake-illustration:hover {
+    transform: scale(0.85) translateY(-5px);
+  }
+
+  .cake-option-heading h2 {
+    font-size: 17px;
+  }
+
+  .cake-price-card {
+    padding: 19px;
+  }
+
+  .cake-price-card > strong {
+    font-size: 25px;
+  }
+}
+
+/* CUSTOM CAKE CART DETAILS */
+
+.custom-cart-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  color: #8B746D;
+}
+
+.custom-cart-details small {
+  font-size: 12px;
+  line-height: 1.5;
+}
+/* CUSTOM CAKE DETAILS IN CHECKOUT */
+
+.checkout-custom-details {
+  display: block;
+  margin-top: 7px;
+  color: #8B746D;
+  font-size: 12px;
+  line-height: 1.7;
+}

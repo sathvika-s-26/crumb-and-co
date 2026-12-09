@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Cake Studio | Crumb & Co.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <div class="announcement-bar">
+    Freshly baked happiness, delivered with love ♡
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🧁</span>
+        <span>Crumb <span class="logo-amp">&</span> Co.</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Our Treats</a>
+        <a href="custom-cake.html" class="active">Custom Cakes</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="wishlist.html" class="header-icon">
+          ♡ <span id="wishlistCount">0</span>
+        </a>
+        <a href="cart.html" class="header-icon">
+          🛍 <span id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="cake-studio-page">
+
+    <section class="page-heading cake-studio-heading">
+      <p class="eyebrow">YOUR IMAGINATION, OUR ICING</p>
+      <h1>The Custom Cake Studio</h1>
+      <p>A little creativity, a little sweetness, and a cake made just for you.</p>
+    </section>
+
+    <section class="cake-studio-layout">
+
+      <!-- LEFT: LIVE CAKE PREVIEW -->
+
+      <div class="cake-preview-section">
+
+        <div class="cake-preview-heading">
+          <span class="eyebrow">YOUR MASTERPIECE</span>
+          <h2>Made with a little magic ♡</h2>
+        </div>
+
+        <div class="cake-preview-card">
+
+          <div class="cake-preview-decor decor-one">✦</div>
+          <div class="cake-preview-decor decor-two">♡</div>
+          <div class="cake-preview-decor decor-three">✧</div>
+
+          <div class="cake-illustration" id="cakeIllustration">
+
+            <div class="cake-topper" id="cakeTopper">
+              ♡
+            </div>
+
+            <div class="cake-layer cake-top-layer" id="cakeTopLayer">
+              <div class="cake-frosting-drip"></div>
+              <div class="cake-decoration" id="cakeDecoration">
+                <span>🍓</span>
+                <span>🍓</span>
+                <span>🍓</span>
+              </div>
+            </div>
+
+            <div class="cake-layer cake-bottom-layer" id="cakeBottomLayer">
+              <div class="cake-bottom-detail"></div>
+            </div>
+
+            <div class="cake-plate"></div>
+
+          </div>
+
+          <div class="cake-preview-message" id="previewMessage">
+            Made with love ♡
+          </div>
+
+          <div class="cake-preview-caption">
+            Your cake will look something like this!
+          </div>
+
+        </div>
+
+        <div class="cake-preview-note">
+          <span>✨</span>
+          <p>Your design updates as you customise your cake.</p>
+        </div>
+
+      </div>
+
+
+      <!-- RIGHT: CUSTOMISATION FORM -->
+
+      <div class="cake-customisation-section">
+
+        <form id="cakeBuilderForm">
+
+          <!-- FLAVOUR -->
+
+          <section class="cake-option-card">
+            <div class="cake-option-heading">
+              <div>
+                <span class="option-number">01</span>
+                <h2>Choose Your Flavour</h2>
+              </div>
+              <span class="option-required">Required</span>
+            </div>
+
+            <div class="cake-choice-grid flavour-grid">
+
+              <label class="cake-choice selected">
+                <input type="radio" name="flavour"
+                  value="Vanilla" checked>
+                <span class="choice-icon">🍦</span>
+                <span class="choice-name">Vanilla</span>
+              </label>
+
+              <label class="cake-choice">
+                <input type="radio" name="flavour"
+                  value="Chocolate">
+                <span class="choice-icon">🍫</span>
+                <span class="choice-name">Chocolate</span>
+              </label>
+
+              <label class="cake-choice">
+                <input type="radio" name="flavour"
+                  value="Red Velvet">
+                <span class="choice-icon">❤️</span>
+                <span class="choice-name">Red Velvet</span>
+              </label>
+
+              <label class="cake-choice">
+                <input type="radio" name="flavour"
+                  value="Strawberry">
+                <span class="choice-icon">🍓</span>
+                <span class="choice-name">Strawberry</span>
+              </label>
+
+            </div>
+          </section>
+
+
+          <!-- SIZE -->
+
+          <section class="cake-option-card">
+            <div class="cake-option-heading">
+              <div>
+                <span class="option-number">02</span>
+                <h2>Pick Your Size</h2>
+              </div>
+              <span class="option-required">Required</span>
+            </div>
+
+            <div class="cake-size-options">
+
+              <label class="cake-size-choice selected">
+                <input type="radio" name="size"
+                  value="0.5" checked>
+                <span class="size-weight">0.5 kg</span>
+                <span class="size-description">Small celebration</span>
+              </label>
+
+              <label class="cake-size-choice">
+                <input type="radio" name="size"
+                  value="1">
+                <span class="size-weight">1 kg</span>
+                <span class="size-description">Perfect for sharing</span>
+              </label>
+
+              <label class="cake-size-choice">
+                <input type="radio" name="size"
+                  value="2">
+                <span class="size-weight">2 kg</span>
+                <span class="size-description">A bigger celebration</span>
+              </label>
+
+            </div>
+          </section>
+
+
+          <!-- FROSTING -->
+
+          <section class="cake-option-card">
+            <div class="cake-option-heading">
+              <div>
+                <span class="option-number">03</span>
+                <h2>Select Your Frosting</h2>
+              </div>
+            </div>
+
+            <div class="cake-frosting-options">
+
+              <label class="frosting-choice selected">
+                <input type="radio" name="frosting"
+                  value="Buttercream" checked>
+                <span class="frosting-swatch buttercream-swatch"></span>
+                <span>Buttercream</span>
+              </label>
+
+              <label class="frosting-choice">
+                <input type="radio" name="frosting"
+                  value="Chocolate Ganache">
+                <span class="frosting-swatch ganache-swatch"></span>
+                <span>Chocolate Ganache</span>
+              </label>
+
+              <label class="frosting-choice">
+                <input type="radio" name="frosting"
+                  value="Whipped Cream">
+                <span class="frosting-swatch whipped-swatch"></span>
+                <span>Whipped Cream</span>
+              </label>
+
+            </div>
+          </section>
+
+
+          <!-- DECORATIONS -->
+
+          <section class="cake-option-card">
+            <div class="cake-option-heading">
+              <div>
+                <span class="option-number">04</span>
+                <h2>Add Some Decorations</h2>
+              </div>
+              <span class="option-optional">Optional</span>
+            </div>
+
+            <div class="cake-decoration-options">
+
+              <label class="decoration-choice">
+                <input type="checkbox" name="decoration"
+                  value="Sprinkles">
+                <span>🌈</span>
+                <strong>Sprinkles</strong>
+              </label>
+
+              <label class="decoration-choice">
+                <input type="checkbox" name="decoration"
+                  value="Strawberries">
+                <span>🍓</span>
+                <strong>Strawberries</strong>
+              </label>
+
+              <label class="decoration-choice">
+                <input type="checkbox" name="decoration"
+                  value="Cherries">
+                <span>🍒</span>
+                <strong>Cherries</strong>
+              </label>
+
+            </div>
+          </section>
+
+
+          <!-- PERSONAL MESSAGE -->
+
+          <section class="cake-option-card">
+            <div class="cake-option-heading">
+              <div>
+                <span class="option-number">05</span>
+                <h2>Add a Personal Message</h2>
+              </div>
+              <span class="option-optional">Optional</span>
+            </div>
+
+            <input
+              type="text"
+              id="cakeMessage"
+              class="cake-message-input"
+              maxlength="35"
+              placeholder="e.g. Happy Birthday!"
+            >
+
+            <div class="message-character-count">
+              <span id="messageCharacterCount">0</span>/35 characters
+            </div>
+          </section>
+
+
+          <!-- PRICE SUMMARY -->
+
+          <section class="cake-price-card">
+
+            <div>
+              <span class="eyebrow">YOUR CUSTOM CREATION</span>
+              <h2>Estimated Price</h2>
+              <p>Made especially for you ♡</p>
+            </div>
+
+            <strong id="cakePrice">₹599</strong>
+
+          </section>
+
+          <button type="submit"
+            class="primary-button cake-add-button">
+            Add My Custom Cake to Bag ♡
+          </button>
+
+          <p class="cake-form-note">
+            This is a demo customisation experience. No actual order or payment is processed.
+          </p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© <span id="currentYear"></span> Crumb & Co. Made with ♡ and flour.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cake-builder.js" defer></script>
+
+</body>
+</html>
