@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product | Crumb & Co.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="announcement-bar">
+    Little joys, freshly baked. ♡
+  </div>
+
+  <header class="site-header">
+    <a href="index.html" class="brand-logo">
+      <span>🧁</span> Crumb & Co.
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="wishlist.html">♡ <span id="wishlistCount">0</span></a>
+      <a href="cart.html">🛍 <span id="cartCount">0</span></a>
+    </div>
+  </header>
+
+  <main class="product-detail-page">
+
+    <a href="shop.html" class="back-to-shop">← Back to shop</a>
+
+    <section id="productDetail">
+      <p class="loading-message">Preparing something delicious... 🍓</p>
+    </section>
+
+    <section class="related-section">
+      <div class="related-heading">
+        <p class="eyebrow">A LITTLE MORE TO LOVE</p>
+        <h2>You might also like</h2>
+      </div>
+
+      <div class="product-grid" id="relatedProducts"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>🧁 Crumb & Co.</p>
+    <p>Little joys, freshly baked.</p>
+    <p>© <span id="currentYear"></span> Crumb & Co.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/product.js" defer></script>
+
+</body>
+</html>

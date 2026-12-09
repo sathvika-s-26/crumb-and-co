@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Crumb & Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="announcement-bar">
+    Little joys, freshly baked. ♡
+  </div>
+
+  <header class="site-header">
+    <a href="index.html" class="brand-logo">
+      <span>🧁</span> Crumb & Co.
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="about.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="wishlist.html" aria-label="Wishlist">♡ <span id="wishlistCount">0</span></a>
+      <a href="cart.html" aria-label="Shopping cart">🛍 <span id="cartCount">0</span></a>
+    </div>
+  </header>
+
+  <main class="shop-page">
+    <section class="shop-heading">
+      <p class="eyebrow">MADE WITH LOVE, BAKED WITH JOY</p>
+      <h1>A little something <span>sweet.</span></h1>
+      <p>Freshly baked treats for your happiest moments.</p>
+    </section>
+
+    <section class="shop-controls">
+      <div class="shop-search">
+        <input type="search" id="productSearch"
+          placeholder="Search your favourite treats..."
+          aria-label="Search products">
+      </div>
+
+      <div class="shop-filter-row">
+        <div class="category-filters" id="categoryFilters">
+          <button class="filter-btn active" data-category="all">All treats</button>
+          <button class="filter-btn" data-category="cakes">Cakes</button>
+          <button class="filter-btn" data-category="pastries">Pastries</button>
+          <button class="filter-btn" data-category="cookies">Cookies</button>
+          <button class="filter-btn" data-category="breads">Breads</button>
+        </div>
+
+        <select id="sortProducts" aria-label="Sort products">
+          <option value="default">Sort by: Featured</option>
+          <option value="low-high">Price: Low to High</option>
+          <option value="high-low">Price: High to Low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="shop-results">
+      <div class="shop-results-heading">
+        <p id="resultsCount">Our delicious collection</p>
+      </div>
+
+      <div class="product-grid" id="shopProductGrid"></div>
+
+      <p class="no-products" id="noProducts" hidden>
+        No treats found. Try another search! 🍓
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>🧁 Crumb & Co.</p>
+    <p>Little joys, freshly baked.</p>
+    <p>© <span id="currentYear"></span> Crumb & Co.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/shop.js" defer></script>
+</body>
+</html>
