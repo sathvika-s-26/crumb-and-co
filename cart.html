@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Bag | Crumb & Co.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <div class="announcement-bar">
+    Freshly baked happiness, delivered with love ♡
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🧁</span>
+        <span>Crumb <span class="logo-amp">&</span> Co.</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Our Treats</a>
+        <a href="custom-cake.html">Custom Cakes</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="wishlist.html" class="header-icon">
+          ♡ <span id="wishlistCount">0</span>
+        </a>
+        <a href="cart.html" class="header-icon active">
+          🛍 <span id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="cart-page">
+    <section class="page-heading">
+      <p class="eyebrow">A LITTLE BOX OF HAPPINESS</p>
+      <h1>Your Shopping Bag</h1>
+      <p>Good things are waiting to come home with you.</p>
+    </section>
+
+    <section class="cart-layout">
+      <div class="cart-items-section">
+        <div class="cart-section-heading">
+          <h2>Your treats <span id="cartItemCount">(0)</span></h2>
+          <a href="shop.html">Continue shopping →</a>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div id="emptyCart" class="empty-cart" hidden>
+          <span class="empty-cart-icon">🧺</span>
+          <h2>Your bag is feeling a little empty!</h2>
+          <p>Let's fill it with something delicious.</p>
+          <a href="shop.html" class="primary-button">Explore our treats</a>
+        </div>
+      </div>
+
+      <aside class="cart-summary" id="cartSummary">
+        <h2>Order Summary</h2>
+
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">₹0</strong>
+        </div>
+
+        <div class="summary-line">
+          <span>Delivery</span>
+          <strong id="deliveryFee">₹0</strong>
+        </div>
+
+        <div class="summary-divider"></div>
+
+        <div class="summary-line summary-total">
+          <span>Total</span>
+          <strong id="cartTotal">₹0</strong>
+        </div>
+
+        <p class="delivery-note">♡ Free delivery on orders above ₹999!</p>
+
+        <button id="checkoutButton" class="primary-button checkout-button">
+          Proceed to checkout →
+        </button>
+
+        <p class="secure-note">A little sweetness, coming right up ♡</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© <span id="currentYear"></span> Crumb & Co. Made with ♡ and flour.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+</body>
+</html>

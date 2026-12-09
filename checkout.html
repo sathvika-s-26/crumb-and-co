@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Crumb & Co.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <div class="announcement-bar">
+    Freshly baked happiness, delivered with love ♡
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🧁</span>
+        <span>Crumb <span class="logo-amp">&</span> Co.</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Our Treats</a>
+        <a href="custom-cake.html">Custom Cakes</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="wishlist.html" class="header-icon">
+          ♡ <span id="wishlistCount">0</span>
+        </a>
+        <a href="cart.html" class="header-icon">
+          🛍 <span id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="checkout-page">
+    <section class="page-heading">
+      <p class="eyebrow">ALMOST THERE!</p>
+      <h1>Sweeten Your Day</h1>
+      <p>Just a few details before your treats are ready.</p>
+    </section>
+
+    <div id="checkoutEmpty" class="empty-cart" hidden>
+      <span class="empty-cart-icon">🧺</span>
+      <h2>Your bag is empty!</h2>
+      <p>Add some treats before checking out.</p>
+      <a href="shop.html" class="primary-button">Explore our treats</a>
+    </div>
+
+    <form id="checkoutForm" class="checkout-layout" novalidate>
+      <div class="checkout-form-section">
+
+        <section class="checkout-card">
+          <h2>01. Your Details</h2>
+
+          <div class="form-grid">
+            <div class="form-field full-width">
+              <label for="customerName">Full Name</label>
+              <input type="text" id="customerName"
+                placeholder="Your name" required minlength="2">
+              <small class="field-error"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="customerEmail">Email Address</label>
+              <input type="email" id="customerEmail"
+                placeholder="you@example.com" required>
+              <small class="field-error"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="customerPhone">Phone Number</label>
+              <input type="tel" id="customerPhone"
+                placeholder="10-digit mobile number"
+                inputmode="numeric" maxlength="10" required>
+              <small class="field-error"></small>
+            </div>
+          </div>
+        </section>
+
+        <section class="checkout-card">
+          <h2>02. Delivery Address</h2>
+
+          <div class="form-grid">
+            <div class="form-field full-width">
+              <label for="address">House / Street Address</label>
+              <textarea id="address" rows="3"
+                placeholder="Enter your full address" required></textarea>
+              <small class="field-error"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="city">City</label>
+              <input type="text" id="city"
+                placeholder="Your city" required>
+              <small class="field-error"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="pincode">PIN Code</label>
+              <input type="text" id="pincode"
+                placeholder="6-digit PIN code"
+                inputmode="numeric" maxlength="6" required>
+              <small class="field-error"></small>
+            </div>
+
+            <div class="form-field full-width">
+              <label for="deliveryNote">Delivery Note (Optional)</label>
+              <textarea id="deliveryNote" rows="2"
+                placeholder="Any special instructions?"></textarea>
+            </div>
+          </div>
+        </section>
+
+        <section class="checkout-card">
+          <h2>03. Payment Method</h2>
+
+          <div class="payment-option">
+            <span>💵</span>
+            <div>
+              <strong>Cash on Delivery</strong>
+              <p>Demo checkout only — no actual payment will be collected.</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="checkout-summary">
+        <h2>Your Order</h2>
+
+        <div id="checkoutItems" class="checkout-items"></div>
+
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <strong id="checkoutSubtotal">₹0</strong>
+        </div>
+
+        <div class="summary-line">
+          <span>Delivery</span>
+          <strong id="checkoutDelivery">₹0</strong>
+        </div>
+
+        <div class="summary-divider"></div>
+
+        <div class="summary-line summary-total">
+          <span>Total</span>
+          <strong id="checkoutTotal">₹0</strong>
+        </div>
+
+        <button type="submit" class="primary-button place-order-button">
+          Place My Order ♡
+        </button>
+
+        <p class="secure-note">Made with love, baked with care.</p>
+      </aside>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© <span id="currentYear"></span> Crumb & Co. Made with ♡ and flour.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+</body>
+</html>

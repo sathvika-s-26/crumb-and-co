@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmed | Crumb & Co.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <div class="announcement-bar">
+    Freshly baked happiness, delivered with love ♡
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🧁</span>
+        <span>Crumb <span class="logo-amp">&</span> Co.</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Our Treats</a>
+        <a href="custom-cake.html">Custom Cakes</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="wishlist.html" class="header-icon">
+          ♡ <span id="wishlistCount">0</span>
+        </a>
+        <a href="cart.html" class="header-icon">
+          🛍 <span id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="success-page">
+    <section class="success-heading">
+      <div class="success-icon">🎉</div>
+      <p class="eyebrow">SWEET SUCCESS!</p>
+      <h1>Your Order is Confirmed!</h1>
+      <p>Thank you for choosing Crumb & Co. Your little box of happiness awaits!</p>
+    </section>
+
+    <section id="orderDetails" class="order-details">
+      <div class="order-id-card">
+        <span>ORDER NUMBER</span>
+        <strong id="orderId">—</strong>
+        <small id="orderDate"></small>
+      </div>
+
+      <div class="order-info-grid">
+        <div class="order-info-card">
+          <h3>Delivery Details</h3>
+          <p id="customerDetails"></p>
+          <p id="deliveryAddress"></p>
+        </div>
+
+        <div class="order-info-card">
+          <h3>Order Summary</h3>
+          <div id="successItems"></div>
+          <div class="success-total">
+            <span>Total Paid</span>
+            <strong id="successTotal">₹0</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="noOrder" class="empty-cart" hidden>
+      <span class="empty-cart-icon">🧁</span>
+      <h2>No recent order found</h2>
+      <p>Explore our treats and find something delicious!</p>
+      <a href="shop.html" class="primary-button">Explore treats</a>
+    </section>
+
+    <div class="success-actions" id="successActions">
+      <a href="shop.html" class="primary-button">Continue Shopping ♡</a>
+      <a href="index.html" class="secondary-button">Back to Home</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© <span id="currentYear"></span> Crumb & Co. Made with ♡ and flour.</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/order-success.js" defer></script>
+</body>
+</html>
